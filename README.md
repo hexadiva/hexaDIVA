@@ -1,17 +1,9 @@
-## ✦ hexaDIVA 
+# welcome to hexaDIVA :)
 
-**. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.**
+—> i currently make projects in either Python, Julia, or JavaScript
 
-**✎ programming languages:** Python, Julia, C++ (eventually)
+—> expect CLI tools, simple Discord bots/apps
 
-**. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.**
+—> aspiring cybersecurity student
 
-**˗ˏˋ** anything networks related
-
-**˗ˏˋ** simple CLI games
-
-**˗ˏˋ** CLI utilities (i.e. image conversions)
-
-**. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.**
-
-thank you for reading!!! greatly appreciated :D
+thanks for reading! <3
