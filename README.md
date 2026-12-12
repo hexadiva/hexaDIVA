@@ -1,9 +1,3 @@
-# welcome to hexaDIVA :)
+--> command-line and graphical projects
 
-—> i currently make projects in either Python, Julia, or JavaScript
-
-—> expect CLI tools, simple Discord bots/apps
-
-—> aspiring cybersecurity student
-
-thanks for reading! <3
+--> main language is Python, experimental with others
